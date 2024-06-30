@@ -2,10 +2,10 @@
   "public": {
     "debugMode": true,
     "websiteInfo": {
-      "websiteName": "(Β)ACGN股票歷史博物館",
+      "websiteName": "(Γ)ACGN股票歷史博物館",
       "description": "｜ 尋找你的老婆！ \n｜ 喜歡嗎？那麼就入股吧！",
-      "domainName": "r26-museum.acgn-stock.com",
-      "image": "https://r26-museum.acgn-stock.com/ms-icon-310x310.png",
+      "domainName": "r27-museum.acgn-stock.com",
+      "image": "https://r27-museum.acgn-stock.com/ms-icon-310x310.png",
       "timezone": 8
     },
     "prerender": {
@@ -129,7 +129,7 @@
         }
       }
     },
-    "lastRoundEndTime": "2024-03-31T02:00:04.000Z"
+    "lastRoundEndTime": "2024-06-30T02:00:04.000Z"
   },
   "autoRedirectDomainPortSettings": {
     "8880": "test.acgn-stock.com"
